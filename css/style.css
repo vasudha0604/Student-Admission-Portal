@@ -1,0 +1,150 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', sans-serif;
+    background: linear-gradient(135deg, #eaf2ff, #f8faff);
+    color: #24344d;
+    min-height: 100vh;
+}
+
+/* Navigation */
+.navbar {
+    background: linear-gradient(90deg, #102b50, #245b91) !important;
+    padding: 18px 0;
+}
+
+.navbar-brand {
+    letter-spacing: 1px;
+    font-size: 20px;
+}
+
+/* Main form container */
+.form-container {
+    background: white;
+    max-width: 900px;
+    margin: auto;
+    padding: 35px;
+    border-radius: 18px;
+    box-shadow: 0 10px 35px rgba(20, 55, 95, 0.12);
+    animation: fadeUp 0.7s ease;
+}
+
+.form-container h2 {
+    color: #173b65;
+    font-weight: 700;
+}
+
+/* Section headings */
+.section-title {
+    color: #245b91;
+    border-left: 4px solid #3b82c4;
+    padding-left: 12px;
+    margin-bottom: 20px;
+    font-weight: 650;
+}
+
+/* Form labels */
+label {
+    font-weight: 600;
+    margin-bottom: 7px;
+    color: #344c68;
+}
+
+/* Form inputs */
+.form-control,
+.form-select {
+    border: 1px solid #d5dfeb;
+    border-radius: 8px;
+    padding: 11px;
+    transition: 0.3s ease;
+}
+
+.form-control:focus,
+.form-select:focus {
+    border-color: #367db8;
+    box-shadow: 0 0 0 3px rgba(54, 125, 184, 0.13);
+}
+
+/* Buttons */
+.btn-primary {
+    background: linear-gradient(90deg, #1c4e80, #367db8);
+    border: none;
+    padding: 12px;
+    border-radius: 8px;
+    font-weight: 600;
+    transition: 0.3s ease;
+}
+
+.btn-primary:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 15px rgba(28, 78, 128, 0.25);
+}
+
+/* Success page */
+.success-box {
+    max-width: 750px;
+    margin: auto;
+    padding: 40px;
+    background: white;
+    border-radius: 18px;
+    box-shadow: 0 10px 35px rgba(20, 55, 95, 0.12);
+    animation: fadeUp 0.7s ease;
+}
+
+.success-box h1 {
+    color: #16845b;
+    font-weight: 700;
+    margin-bottom: 15px;
+}
+
+.success-box h4 {
+    color: #245b91;
+    margin: 20px 0;
+}
+
+/* Student records table */
+.table-responsive {
+    background: white;
+    padding: 20px;
+    border-radius: 15px;
+    box-shadow: 0 8px 25px rgba(20, 55, 95, 0.1);
+}
+
+.table {
+    vertical-align: middle;
+}
+
+.table thead th {
+    background: #dceaff;
+    color: #173b65;
+    white-space: nowrap;
+}
+
+/* Animation */
+@keyframes fadeUp {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Responsive layout */
+@media (max-width: 768px) {
+    .form-container,
+    .success-box {
+        padding: 22px;
+    }
+
+    .navbar-brand {
+        font-size: 15px;
+    }
+}
